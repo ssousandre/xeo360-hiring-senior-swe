@@ -1,0 +1,17 @@
+{
+  "name": "senior-swe-exercise",
+  "private": true,
+  "packageManager": "pnpm@10.30.1",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "test": "turbo test",
+    "type-check": "turbo type-check",
+    "lint": "turbo lint"
+  },
+  "devDependencies": {
+    "prettier": "^3.8.3",
+    "turbo": "^2.5.4",
+    "typescript": "^5.8.3"
+  }
+}

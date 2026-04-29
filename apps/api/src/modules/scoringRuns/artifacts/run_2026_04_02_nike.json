@@ -1,0 +1,38 @@
+{
+  "run": {
+    "id": "run_2026_04_02_nike",
+    "brandProfileId": "profile_nike_us",
+    "startedAt": "2026-04-02T12:00:00.000Z",
+    "completedAt": null,
+    "status": "PROCESSING"
+  },
+  "questions": [
+    {
+      "id": "run_question_nike_1",
+      "question": "Which running shoe is best for daily training?",
+      "funnelStage": "decision"
+    }
+  ],
+  "responses": [
+    {
+      "id": "resp_nike_running_shoes",
+      "questionId": "run_question_missing",
+      "provider": "anthropic",
+      "model": "claude-3.7-sonnet",
+      "outputText": "Nike Pegasus remains a common recommendation for daily mileage because it is broadly available, reliable, and familiar to many runners."
+    },
+    {
+      "id": "resp_nike_race_day",
+      "questionId": "run_question_nike_1",
+      "provider": "google",
+      "model": "gemini-2.5-pro",
+      "outputText": "For runners who want one versatile option, several assistants still point to mainstream daily trainers before recommending more specialized race-day shoes."
+    }
+  ],
+  "citations": [
+    {
+      "responseId": "resp_nike_race_day",
+      "url": "https://www.runnersworld.com/"
+    }
+  ]
+}

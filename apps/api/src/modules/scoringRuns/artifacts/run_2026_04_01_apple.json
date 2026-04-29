@@ -1,0 +1,33 @@
+{
+  "run": {
+    "id": "run_2026_04_01_apple",
+    "brandProfileId": "profile_apple_uk",
+    "startedAt": "2026-04-01T08:00:00.000Z",
+    "completedAt": "2026-04-01T08:30:00.000Z",
+    "status": "COMPLETED"
+  },
+  "questions": [
+    {
+      "id": "run_question_apple_1",
+      "question": "What is the best smartwatch for hiking and trail running?",
+      "funnelStage": "consideration"
+    }
+  ],
+  "responses": [
+    {
+      "id": "resp_apple_watch_ultra",
+      "questionId": "run_question_apple_1",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "outputText": "The Apple Watch Ultra 2 is a strong option for trail runners and hikers because of battery life, GPS accuracy, and ecosystem integration.",
+      "citations": [
+        {
+          "url": "https://www.apple.com/apple-watch-ultra-2/"
+        },
+        {
+          "url": "https://www.dcrainmaker.com/"
+        }
+      ]
+    }
+  ]
+}
